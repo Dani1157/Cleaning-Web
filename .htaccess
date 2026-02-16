@@ -1,0 +1,52 @@
+# ============================================
+# SECURITY HEADERS FOR S&R FAMILY AND FRIENDS
+# ============================================
+
+# Enable rewrite engine
+RewriteEngine On
+
+# Force HTTPS (uncomment after SSL is installed)
+# RewriteCond %{HTTPS} off
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+
+# Security Headers
+<IfModule mod_headers.c>
+    # Prevent clickjacking
+    Header set X-Frame-Options "SAMEORIGIN"
+    
+    # Enable XSS protection
+    Header set X-XSS-Protection "1; mode=block"
+    
+    # Prevent MIME type sniffing
+    Header set X-Content-Type-Options "nosniff"
+    
+    # Control referrer information
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+    
+    # Content Security Policy
+    Header set Content-Security-Policy "default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; style-src 'self' https://cdnjs.cloudflare.com; img-src 'self' data:; font-src 'self' https://cdnjs.cloudflare.com; connect-src 'self' https://api.emailjs.com;"
+    
+    # Remove server signature
+    Header unset Server
+    Header unset X-Powered-By
+</IfModule>
+
+# Protect sensitive files
+<FilesMatch "^\.">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Protect includes folder
+<IfModule mod_rewrite.c>
+    RewriteRule ^(includes|config)/ - [F,L]
+</IfModule>
+
+# Disable directory browsing
+Options -Indexes
+
+# Protect wp-config if you ever use WordPress
+<Files wp-config.php>
+    Order allow,deny
+    Deny from all
+</Files>

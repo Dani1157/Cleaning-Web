@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>S&R Family and Friends · cleaning with heart</title>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Link to external CSS file -->
+  <link rel="stylesheet" href="style.css">
+  <!-- EmailJS library -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container header-flex">
+      <div class="logo">
+        <h1>S&R Family and Friends</h1>
+        <span>cleaning with heart</span>
+      </div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <span class="header-phone"><i class="fas fa-phone-alt"></i> +44 7826 898995</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h2>Professional cleaning with a family touch</h2>
+        <p style="font-size: 1.3rem; color: #2b5c6b;">Reliable, friendly & spotless — since day one.</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary"><i class="fas fa-calendar-check" style="margin-right: 8px;"></i>Request a Clean</a>
+          <a href="#contact" class="btn btn-outline"><i class="fas fa-calculator" style="margin-right: 8px;"></i>Get a Quote for Deep Cleaning</a>
+        </div>
+        <p style="margin-top: 1rem; font-size: 1.1rem; color: #1e3d4c;">
+          <i class="fas fa-tag" style="color: #6ab0b4;"></i> Deep clean special: <strong>£180</strong>
+        </p>
+        <p style="margin-top: 1rem; display: flex; align-items: center; gap: 8px;"><i class="fas fa-check-circle" style="color: #6ab0b4;"></i>Family owned · insured · trustworthy</p>
+      </div>
+      <div class="hero-image" role="img" aria-label="Cleaning professionals at work"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT US SECTION -->
+  <section id="about" class="about">
+    <div class="container about-flex">
+      <div class="about-text">
+        <h2 style="text-align: left; margin-bottom: 1rem;">About S&R Family and Friends</h2>
+        <p><strong>We're not just a cleaning company – we're family.</strong> Founded on the belief that a clean home builds a happy life, we treat every client like one of our own. Trust, reliability, and a warm smile come standard with every visit.</p>
+        <p>Our team is made up of long-term neighbours, friends, and dedicated professionals who take pride in making your space shine. Whether it's your home or office, we handle it with the same care we would our own.</p>
+        <p><i class="fas fa-heart" style="color: #6ab0b4; margin-right: 6px;"></i> <strong>Friendly, vetted, and fully insured.</strong> That's the S&R promise.</p>
+      </div>
+      <div class="about-image" role="img" aria-label="friendly cleaning staff"></div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services" class="services">
+    <div class="container">
+      <h2>Our cleaning services</h2>
+      <div class="cards-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-broom"></i></div>
+          <h3>Regular clean</h3>
+          <p>Weekly, bi-weekly or monthly — we keep your home consistently fresh.</p>
+          <span class="card-tag">maintenance</span>
+        </div>
+        
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-sparkles"></i></div>
+          <h3>Deep clean</h3>
+          <div style="margin: 10px 0 15px;">
+            <span style="background-color: #6ab0b4; color: white; padding: 8px 20px; border-radius: 50px; font-weight: 700; font-size: 1.4rem;">£180</span>
+          </div>
+          <p>Intensive detail: baseboards, inside cabinets, blinds, and more.</p>
+          <span class="card-tag">spring / move-in</span>
+        </div>
+        
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-hand-sparkles"></i></div>
+          <h3>Special services</h3>
+          <p>Carpet steam, post-renovation, office deep cleans, and eco options.</p>
+          <span class="card-tag">custom</span>
+        </div>
+        
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-building"></i></div>
+          <h3>Office cleaning</h3>
+          <p>Commercial spaces, retail, and shared offices — we do it all.</p>
+          <span class="card-tag">business</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION (will be populated by JavaScript) -->
+  <!-- REVIEW COLLECTION FORM -->
+  <div class="review-section" style="margin: 40px auto; padding: 40px 20px; background: linear-gradient(135deg, #ffffff 0%, #f6fbfc 100%); border-radius: 48px; max-width: 800px;">
+    <div style="text-align: center; margin-bottom: 30px;">
+      <span style="font-size: 50px;">⭐</span>
+      <h3 style="color: #1e3d4c; font-size: 28px; margin: 10px 0;">Love Our Service?</h3>
+      <p style="color: #2b5c6b; font-size: 16px;">Leave us a review and you might be featured on our website!</p>
+    </div>
+    
+    <form id="reviewForm" style="max-width: 600px; margin: 0 auto;">
+      <div style="margin-bottom: 20px;">
+        <input type="text" id="reviewName" placeholder="Your Name *" required style="width: 100%; padding: 15px 20px; border: 2px solid #d0e3e6; border-radius: 50px; font-size: 16px; transition: all 0.3s;">
+      </div>
+      
+      <div style="margin-bottom: 20px; text-align: center;">
+        <p style="margin-bottom: 10px; color: #1e3d4c; font-weight: 600;">Your Rating:</p>
+        <div style="display: flex; gap: 10px; justify-content: center; font-size: 35px;">
+          <span class="rating-star" data-rating="1" style="cursor: pointer; color: #ffd700;">★</span>
+          <span class="rating-star" data-rating="2" style="cursor: pointer; color: #ffd700;">★</span>
+          <span class="rating-star" data-rating="3" style="cursor: pointer; color: #ffd700;">★</span>
+          <span class="rating-star" data-rating="4" style="cursor: pointer; color: #ffd700;">★</span>
+          <span class="rating-star" data-rating="5" style="cursor: pointer; color: #ffd700;">★</span>
+        </div>
+        <input type="hidden" id="rating" value="5">
+        <p id="rating-text" style="margin-top: 10px; color: #6ab0b4; font-weight: 500;">Excellent!</p>
+      </div>
+      
+      <div style="margin-bottom: 20px;">
+        <textarea id="reviewText" rows="4" placeholder="Tell us about your experience... *" required style="width: 100%; padding: 15px 20px; border: 2px solid #d0e3e6; border-radius: 30px; font-size: 16px;"></textarea>
+        <div id="reviewCharCount" style="text-align: right; font-size: 12px; color: #6ab0b4; margin-top: 5px;">500 characters remaining</div>
+      </div>
+      
+      <div style="margin-bottom: 25px;">
+        <label style="display: block; margin-bottom: 10px; color: #1e3d4c; font-weight: 500;">
+          <i class="fas fa-camera" style="color: #6ab0b4; margin-right: 8px;"></i>Add a photo (optional)
+        </label>
+        <input type="file" id="reviewPhoto" accept="image/*" style="width: 100%; padding: 10px; border: 2px dashed #d0e3e6; border-radius: 30px;">
+      </div>
+      
+      <button type="submit" id="submitReviewBtn" style="width: 100%; padding: 15px; background-color: #ffd700; color: #1e3d4c; border: none; border-radius: 50px; font-size: 18px; font-weight: 600; cursor: pointer; transition: all 0.3s; box-shadow: 0 4px 12px rgba(255, 215, 0, 0.3);">
+        ⭐ Submit Your Review
+      </button>
+      
+      <div id="reviewSuccessMessage" style="display: none; margin-top: 20px; padding: 15px; background-color: #d4edda; color: #155724; border-radius: 50px; text-align: center; font-weight: 500;">
+        ✅ Thank you for your review! We'll feature it soon.
+      </div>
+    </form>
+  </div>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact">
+    <div class="container contact-container">
+      <div class="contact-info">
+        <h3>Let's talk clean</h3>
+        <div class="contact-detail">
+          <i class="fas fa-phone-alt"></i>
+          <span><strong>+44 7826 898995</strong> <br> <span style="font-size: 0.9rem;">call or text, we're friendly</span></span>
+        </div>
+        <div class="contact-detail">
+          <i class="fas fa-envelope"></i>
+          <span><strong>familycleaning2026@outlook.com</strong> <br> <span style="font-size: 0.9rem;">usually reply within 2h</span></span>
+        </div>
+        <div class="contact-detail">
+          <i class="fas fa-map-marker-alt"></i>
+          <span><strong>Belfast & surrounding</strong> <br> <span style="font-size: 0.9rem;">we travel to you</span></span>
+        </div>
+        <div style="margin-top: 2rem; background: #e7f3f4; padding: 1.5rem; border-radius: 28px;">
+          <p style="font-weight: 500; display: flex; gap: 8px;"><i class="fas fa-clock" style="color:#1e3d4c;"></i> Office hours: Mon–Fri 8am – 8pm</p>
+          <p style="margin-top: 0.8rem; font-weight: 600; color: #1e3d4c;">💰 Deep clean: <span style="background-color: #6ab0b4; color: white; padding: 3px 12px; border-radius: 50px;">£180</span></p>
+          <p style="margin-top: 0.8rem;">Request a callback or fill the form — we'll match you with the perfect cleaner.</p>
+        </div>
+      </div>
+      
+      <div class="contact-form">
+        <h3 style="font-size: 1.8rem; font-weight: 400; margin-bottom: 1.5rem;">Request a clean or quote</h3>
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="name" placeholder="Your name *" required>
+            </div>
+            <div class="form-group">
+              <input type="tel" id="phone" placeholder="Phone number *" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="email" id="email" placeholder="Email address">
+            </div>
+            <div class="form-group">
+              <select id="serviceType" required>
+                <option value="" disabled selected>Select service</option>
+                <option value="regular">Regular clean</option>
+                <option value="deep">Deep clean (£180)</option>
+                <option value="special">Special service</option>
+                <option value="office">Office / commercial</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="4" placeholder="Tell us a bit about your place – size, preferences, or ask for a deep cleaning quote..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;"><i class="fas fa-paper-plane"></i> Send request</button>
+          <p style="font-size: 0.85rem; margin-top: 1rem; color: #4f727b;">We'll reply within a few hours – no spam, only clean.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-flex">
+        <div class="footer-copy">
+          <i class="fas fa-broom" style="margin-right: 8px; color: #6ab0b4;"></i> S&R Family and Friends
+        </div>
+        <div class="footer-phone">
+          <i class="fas fa-phone-alt"></i> +44 7826 898995
+        </div>
+      </div>
+      <div class="footer-small">
+        &copy; 2025 S&R Family and Friends. All rights reserved. Clean with love.
+      </div>
+    </div>
+  </footer>
+
+    <!-- Your existing scripts -->
+  <script src="java.js"></script>
+  
+  <!-- Add this line -->
+  <script src="security.js"></script>
+</body>
+</body>
+</html>
+
