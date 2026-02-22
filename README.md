@@ -5,7 +5,7 @@ Here's your complete README with the wireframes added in the exact spot:
 ## Live Website
 [View Live Project](https://dani1157.github.io/Cleaning-Web/)
 
-![Website Preview](assets/images/website-preview.png)
+![Website Preview](images\website-preview.png)
 
 ## Table of Contents
 1. [UX - User Experience](#ux---user-experience)
